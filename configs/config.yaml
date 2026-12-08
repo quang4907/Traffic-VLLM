@@ -1,0 +1,29 @@
+camera:
+  source: "sample_clips/test_1.mp4"   # Hoặc RTSP URL / 0 cho webcam
+  camera_id: "cam_utehy_01"
+  gps: "20.9333,106.0500"
+  fps: 30
+
+ingestion:
+  buffer_before_sec: 5                 # Giữ 5 giây trước khi va chạm
+  record_after_sec: 12                 # Quay thêm 12 giây sau va chạm
+  yolo_model: "yolov8n.pt"
+  tracker: "bytetrack.yaml"
+  vehicle_classes: [1, 2, 3, 5, 7]     # bicycle, car, motorcycle, bus, truck
+  iou_threshold: 0.05
+  speed_drop_ratio: 0.5                # Giảm >= 50% vận tốc trong 1s
+
+pose_severity:
+  pose_model: "yolov8n-pose.pt"
+  fall_angle_deg: 55.0                 # Góc thân người > 55 độ coi là ngã
+  stand_angle_deg: 35.0                # Góc < 35 độ coi là đứng dậy
+  minor_max_sec: 3.0                   # Đứng dậy <= 3s -> Va quẹt nhẹ
+  critical_min_sec: 10.0               # Bất động > 10s -> Nguy cấp
+
+plate_ocr:
+  blur_threshold: 100.0                # Laplacian variance >= 100 là rõ nét
+  voting_top_k_frames: 10              # Số frame nét nhất để bỏ phiếu
+  min_confidence: 0.3                  # Dưới mức này -> Chưa định danh
+
+database:
+  sqlite_path: "database/emergency.db"

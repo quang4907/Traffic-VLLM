@@ -1,0 +1,19 @@
+# Core Computer Vision & Tracking
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+lapx>=0.5.5
+numpy>=1.26.0
+
+# OCR Biển số (chọn 1 hoặc cài cả 2 để test so sánh)
+easyocr>=1.7.1
+
+# Voice TTS & Alerting
+edge-tts>=6.1.10
+requests>=2.31.0
+python-dotenv>=1.0.1
+
+# Backend API & Web Dashboard
+fastapi>=0.111.0
+uvicorn>=0.30.0
+streamlit>=1.36.0
+pyyaml>=6.0.1
