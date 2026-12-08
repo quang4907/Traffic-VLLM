@@ -1,6 +1,5 @@
 # Traffic-VLLM — Nghiên cứu mô hình suy luận video tai nạn giao thông và cảnh báo khẩn cấp sử dụng Video-LLM
 
-> **Mã đề tài:** `UTEHY.S.2027.001` | **Đơn vị:** Khoa CNTT — Trường ĐH Sư phạm Kỹ thuật Hưng Yên (UTEHY)  
 > **Thời gian:** 09/2026 – 04/2027 | **GitHub chính:** [Quang4907/Traffic-VLLM](https://github.com/Quang4907/Traffic-VLLM)
 
 ---
@@ -9,7 +8,7 @@
 - **GVHD 1:** ThS. Nguyễn Anh Hải
 - **GVHD 2:** TS. Nguyễn Văn Quyết
 - **Nhóm nghiên cứu (Lớp 12425TN):**
-  1. Giang Anh Quang (Chủ nhiệm đề tài)
+  1. Giang Anh Quang
   2. Trần Tiến Minh
   3. Huỳnh Thị Thu Hoài
   4. Vũ Tuấn Anh
